@@ -14,7 +14,6 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
-
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -27,9 +26,12 @@ android {
             )
         }
     }
+
     compileOptions {
+        // Con minSdk 24 usamos desugaring para java.time (Instant/LocalDate)
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
+        isCoreLibraryDesugaringEnabled = true
     }
     kotlinOptions {
         jvmTarget = "11"
@@ -40,15 +42,29 @@ android {
 }
 
 dependencies {
-
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
+
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.ui)
     implementation(libs.androidx.ui.graphics)
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
+
+    // Estado saveable (rememberSaveable)
+    implementation(libs.androidx.compose.runtime.saveable)
+
+    // Íconos extendidos
+    implementation(libs.androidx.material.icons.extended)
+    implementation(libs.androidx.compose.runtime.saveable)
+    // Material Components + AppCompat (para Theme.Material3.DayNight.NoActionBar)
+    implementation(libs.android.material)
+    implementation(libs.androidx.appcompat)
+
+    // Desugaring java.time (si lo activaste en compileOptions)
+    coreLibraryDesugaring(libs.desugar.jdk.libs)
+
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
