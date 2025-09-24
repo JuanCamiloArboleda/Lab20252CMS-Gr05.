@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">Lab1-UI</string>
+    <string name="lab1_ui_title">Lab 1 - UI</string>
+    <string name="app_logo_content_description">Application logo</string>
+    <string name="personal_data">Personal Data</string>
+    <string name="contact_data">Contact Data</string>
+
+    <!-- Strings for PersonalDataActivity -->
+    <string name="personal_info_title">Personal Information</string>
+    <string name="first_name_label">First Name *</string>
+    <string name="last_name_label">Last Name *</string>
+    <string name="required_field_error">This field is required</string>
+    <string name="first_name_required_error_landscape">First name required</string>
+    <string name="last_name_required_error_landscape">Last name required</string>
+    <string name="gender_section_label">Gender (optional)</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="gender_other">Other</string>
+    <string name="birth_date_label">Date of birth *</string>
+    <string name="birth_date_select_error">Select the date</string>
+    <string name="dialog_ok_button">OK</string>
+    <string name="dialog_cancel_button">Cancel</string>
+    <string name="education_level_label">Education Level (optional)</string>
+    <string-array name="education_levels_array">
+        <item>Primary</item>
+        <item>Secondary</item>
+        <item>Technical</item>
+        <item>Technological</item>
+        <item>Undergraduate</item>
+        <item>Postgraduate</item>
+    </string-array>
+    <string name="next_button">Next</string>
+    <string name="required_fields_asterisk_note">Fields with * are required</string>
+    <string name="validation_success_toast">Validated. Check Logcat (tag: Lab1).</string>
+    <string name="validation_error_toast">Complete the required fields</string>
+
+    <!-- Strings for ContactDataActivity -->
+    <string name="contact_info_title">Contact Information</string>
+    <string name="phone_label">Phone *</string>
+    <string name="address_label">Address</string>
+    <string name="email_label">Email *</string>
+    <string name="country_label">Country *</string>
+    <string-array name="countries_latam_array">
+        <item>Argentina</item>
+        <item>Bolivia</item>
+        <item>Brazil</item>
+        <item>Chile</item>
+        <item>Colombia</item>
+        <item>Costa Rica</item>
+        <item>Cuba</item>
+        <item>Ecuador</item>
+        <item>El Salvador</item>
+        <item>Guatemala</item>
+        <item>Honduras</item>
+        <item>Mexico</item>
+        <item>Nicaragua</item>
+        <item>Panama</item>
+        <item>Paraguay</item>
+        <item>Peru</item>
+        <item>Dominican Republic</item>
+        <item>Uruguay</item>
+        <item>Venezuela</item>
+    </string-array>
+    <string name="city_label">City</string>
+    <string-array name="cities_co_array">
+        <item>Bogotá</item>
+        <item>Medellín</item>
+        <item>Cali</item>
+        <item>Barranquilla</item>
+        <item>Cartagena</item>
+        <item>Bucaramanga</item>
+        <item>Pereira</item>
+        <item>Cúcuta</item>
+        <item>Santa Marta</item>
+        <item>Manizales</item>
+        <item>Ibagué</item>
+        <item>Villavicencio</item>
+        <item>Pasto</item>
+    </string-array>
+    <string name="save_button">Save</string>
+</resources>

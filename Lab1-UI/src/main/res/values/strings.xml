@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">Lab1-UI</string>
+    <string name="lab1_ui_title">Lab 1 - UI</string>
+    <string name="app_logo_content_description">Logo de la aplicación</string>
+    <string name="personal_data">Datos personales</string>
+    <string name="contact_data">Datos de contacto</string>
+
+    <!-- Strings for PersonalDataActivity -->
+    <string name="personal_info_title">Información personal</string>
+    <string name="first_name_label">Nombres *</string>
+    <string name="last_name_label">Apellidos *</string>
+    <string name="required_field_error">Este campo es obligatorio</string>
+    <string name="first_name_required_error_landscape">Nombre obligatorio</string>
+    <string name="last_name_required_error_landscape">Apellido obligatorio</string>
+    <string name="gender_section_label">Sexo (opcional)</string>
+    <string name="gender_male">Masculino</string>
+    <string name="gender_female">Femenino</string>
+    <string name="gender_other">Otro</string>
+    <string name="birth_date_label">Fecha de nacimiento *</string>
+    <string name="birth_date_select_error">Selecciona la fecha</string>
+    <string name="dialog_ok_button">OK</string>
+    <string name="dialog_cancel_button">Cancelar</string>
+    <string name="education_level_label">Grado de escolaridad (opcional)</string>
+    <string-array name="education_levels_array">
+        <item>Primaria</item>
+        <item>Secundaria</item>
+        <item>Técnica</item>
+        <item>Tecnológica</item>
+        <item>Pregrado</item>
+        <item>Posgrado</item>
+    </string-array>
+    <string name="next_button">Siguiente</string>
+    <string name="required_fields_asterisk_note">Campos con * son obligatorios</string>
+    <string name="validation_success_toast">Validado. Revisa Logcat (tag: Lab1).</string>
+    <string name="validation_error_toast">Completa los campos obligatorios</string>
+
+    <!-- Strings for ContactDataActivity -->
+    <string name="contact_info_title">Información de contacto</string>
+    <string name="phone_label">Teléfono *</string>
+    <string name="address_label">Dirección</string>
+    <string name="email_label">Email *</string>
+    <string name="country_label">País *</string>
+    <string-array name="countries_latam_array">
+        <item>Argentina</item>
+        <item>Bolivia</item>
+        <item>Brasil</item>
+        <item>Chile</item>
+        <item>Colombia</item>
+        <item>Costa Rica</item>
+        <item>Cuba</item>
+        <item>Ecuador</item>
+        <item>El Salvador</item>
+        <item>Guatemala</item>
+        <item>Honduras</item>
+        <item>México</item>
+        <item>Nicaragua</item>
+        <item>Panamá</item>
+        <item>Paraguay</item>
+        <item>Perú</item>
+        <item>República Dominicana</item>
+        <item>Uruguay</item>
+        <item>Venezuela</item>
+    </string-array>
+    <string name="city_label">Ciudad</string>
+    <string-array name="cities_co_array">
+        <item>Bogotá</item>
+        <item>Medellín</item>
+        <item>Cali</item>
+        <item>Barranquilla</item>
+        <item>Cartagena</item>
+        <item>Bucaramanga</item>
+        <item>Pereira</item>
+        <item>Cúcuta</item>
+        <item>Santa Marta</item>
+        <item>Manizales</item>
+        <item>Ibagué</item>
+        <item>Villavicencio</item>
+        <item>Pasto</item>
+    </string-array>
+    <string name="save_button">Guardar</string>
+</resources>
